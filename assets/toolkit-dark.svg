@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="176" viewBox="0 0 800 176" font-family="-apple-system, 'SF Pro Display', 'Segoe UI', Inter, 'Helvetica Neue', Roboto, Arial, sans-serif" role="img">
+<rect x="4" y="60" width="792" height="1" fill="#222D47"/>
+<rect x="4" y="114" width="792" height="1" fill="#222D47"/>
+<rect x="4" y="168" width="792" height="1" fill="#222D47"/>
+<text x="4" y="39" font-size="13" fill="#8C99B5">Languages</text>
+<text x="176" y="40" font-size="17" fill="#E8EEF9"><tspan>C++</tspan><tspan dx="34">C</tspan><tspan dx="34">Java</tspan><tspan dx="34">Python</tspan></text>
+<text x="4" y="93" font-size="13" fill="#8C99B5">Design &amp; web</text>
+<text x="176" y="94" font-size="17" fill="#E8EEF9"><tspan>HTML</tspan><tspan dx="34">CSS</tspan><tspan dx="34">Figma</tspan></text>
+<text x="4" y="147" font-size="13" fill="#8C99B5">Tools</text>
+<text x="176" y="148" font-size="17" fill="#E8EEF9"><tspan>Git</tspan><tspan dx="34">GitHub</tspan><tspan dx="34">Android Studio</tspan><tspan dx="34">VS Code</tspan></text>
+</svg>
